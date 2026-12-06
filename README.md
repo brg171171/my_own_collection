@@ -1,7 +1,7 @@
 # Собственная коллекция Ansible: результаты
 
 Коллекция: [исходники версии 1.0.0](https://github.com/brg171171/my_own_collection/tree/1.0.0).
-Пакет: [скачать архив Galaxy](https://github.com/brg171171/my_own_collection/releases/download/1.0.0/my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz).
+Пакет: [скачать архив Galaxy](https://github.com/user-attachments/files/35952307/my_own_namespace-yandex_cloud_elk-1.0.0.tar.gz).
 
 ## Шаг 4. Локальный запуск модуля
 ![Модуль создал файл с заданным текстом](screenshots/Снимок4_1.png)
