@@ -1,0 +1,20 @@
+---
+namespace: my_own_namespace
+name: yandex_cloud_elk
+version: 1.0.0
+readme: README.md
+authors:
+  - Boris Gorelik (@brg171171)
+description: Manage UTF-8 text files with a custom Ansible module and role.
+license:
+  - GPL-3.0-or-later
+tags: [linux, files]
+dependencies: {}
+repository: https://github.com/brg171171/my_own_collection
+issues: https://github.com/brg171171/my_own_collection/issues
+build_ignore:
+  - .git
+  - .gitignore
+  - screenshots
+  - REPORT.md
+  - dist

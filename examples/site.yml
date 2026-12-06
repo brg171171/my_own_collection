@@ -1,0 +1,6 @@
+---
+- name: Apply the collection role
+  hosts: all
+  gather_facts: true
+  roles:
+    - role: my_own_namespace.yandex_cloud_elk.write_text

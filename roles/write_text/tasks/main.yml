@@ -1,0 +1,5 @@
+---
+- name: Ensure the requested UTF-8 file exists
+  my_own_namespace.yandex_cloud_elk.my_own_module:
+    path: "{{ write_text_path }}"
+    content: "{{ write_text_content }}"

@@ -1,0 +1,4 @@
+---
+write_text_path: "{{ ansible_facts['user_dir'] }}/my_own_collection_demo.txt"
+write_text_content: |
+  Привет из роли write_text!
